@@ -1,0 +1,45 @@
+# Environnement virtuel Python
+venv/
+env/
+ENV/
+.venv
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Variables d'environnement
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Données locales (optionnel : à personnaliser selon vos besoins)
+# data/raw/*.pdf
+# data/raw/*.csv
+vector_db/faiss.index
+vector_db/passages.pkl
+
+# Logs
+*.log
+logs/
+
+# Fichiers temporaires
+*.tmp
+.cache/
